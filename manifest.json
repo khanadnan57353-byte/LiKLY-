@@ -1,0 +1,12 @@
+
+{
+  "name": "LIKLY",
+  "short_name": "LIKLY",
+  "description": "Order groceries, food and daily essentials with LIKLY. Convenient local delivery.",
+  "start_url": "https://2hqg4i.mimo.run/index.html",
+  "scope": "https://2hqg4i.mimo.run/",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#111111",
+  "icons": []
+}
